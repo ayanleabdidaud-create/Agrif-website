@@ -84,6 +84,7 @@ body{
     padding-top: 140px;
     padding-left: 12%;
     padding-right: 12%;
+    border-radius: 50%;
  }
  .hero p{
     color: gray;
